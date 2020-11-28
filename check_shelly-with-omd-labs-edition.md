@@ -46,3 +46,7 @@ Please do a su - monitoring for administration of this site.
 ```
 
 **Important:** there' a new user "omdadmin" with a random passwort created. Please note the password, we will need it later.
+
+Next step: we need to enable some additional features in order to generate performance data with Grafana, therefore we use
+
+`sudo omd config monitoring` in order to enable the additional features.
