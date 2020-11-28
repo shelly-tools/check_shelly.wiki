@@ -20,7 +20,3 @@ Next step is the installation:
 
 `sudo apt-get install -y omd`
 
-After successful omd installation we have to install php-curl, which is needed for the check_shelly.
- 
-`sudo apt-get install php-curl `
-
