@@ -1,1 +1,0 @@
-# Configure the check_shelly as a Thruk monitoring command
