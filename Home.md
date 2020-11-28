@@ -1,6 +1,6 @@
 # Tutorial 
 
-This tutorial is based on check_shelly and omd-labs edition, a monitoring system.
+This tutorial is based on check_shelly and omd-labs edition, a monitoring system. It is a short "Howto" to show you how to monitor your Shellys, track energy data, device temperature and other useful stuff.
 
 1. [installd omd-labs edition](https://github.com/shelly-tools/check_shelly/wiki/Install-omd-labs-edition)
 
