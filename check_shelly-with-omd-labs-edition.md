@@ -27,6 +27,8 @@ After successful omd installation we have to install php-curl, which is needed f
 
 # Configuration
 
+### Create a monitoring site
+
 We start with creating a monitoring site. In this example the site is simply named "monitoring"
 
 `sudo omd create monitoring`
@@ -47,6 +49,16 @@ Please do a su - monitoring for administration of this site.
 
 **Important:** there' a new user "omdadmin" with a random passwort created. Please note the password, we will need it later.
 
-Next step: we need to enable some additional features in order to generate performance data with Grafana, therefore we use
+### enable additional features
 
-`sudo omd config monitoring` in order to enable the additional features.
+Next step: we need to enable some additional features in order to generate performance data with Grafana, therefore we use `sudo omd config monitoring` in order to enable the additional features.
+
+Go to addons and enable **Grafana**, **Nagflux** and **InfluxDB**
+
+
+Then Exit the config screen
+
+Once all addons are enabled we can start our newly created site:
+
+`sudo omd start monitoring`
+
