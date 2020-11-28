@@ -62,3 +62,16 @@ Once all addons are enabled we can start our newly created site:
 
 `sudo omd start monitoring`
 
+The site should start and you should get some kind of reply:
+
+```
+Starting influxdb......first run, waiting for initial _internal database..OK
+Starting rrdcached...OK
+Starting Grafana...OK
+Starting npcd...OK
+Starting naemon...OK
+Starting dedicated Apache for site icinga...OK
+Starting Nagflux...OK
+Initializing Crontab...OK
+```
+
