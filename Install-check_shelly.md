@@ -1,6 +1,14 @@
 # Installation
 check_shelly is written in PHP, all you need is to place the script within the sites monitoring plugins directory and make it executable.
 
+### install php-curl
+
+After successful omd installation and configuration we have to install php-curl, which is needed for the check_shelly.
+ 
+`sudo apt-get install php-curl `
+
+### install check_shelly
+
 Download via
 
 `sudo su -c 'curl https://raw.githubusercontent.com/shelly-tools/check_shelly/master/check_shelly >/opt/omd/sites/monitorng/local/lib/monitoring-plugins/check_shelly'`
