@@ -9,6 +9,6 @@ Now we change ownership and make it executable
 
 `sudo chmod +x /opt/omd/sites/monitoring/local/lib/monitoring-plugins/check_shelly`
 
-`sudo chown shelly:shelly /opt/omd/sites/monitoring/local/lib/monitoring-plugins/check_shelly`
+`sudo chown monitoring:monitoring /opt/omd/sites/monitoring/local/lib/monitoring-plugins/check_shelly`
 
 
