@@ -9,9 +9,9 @@ Fill in the device properties such as hostname, alias and ip address and specify
 
 **save to:** /shellys.cfg
 
-**hostname: ** the Shellys hostname
+**hostname:** the Shellys hostname
 
-**alias: ** any type of alias such as "kitchen light" or even the hostname as used in my exmaple.
+**alias:** any type of alias such as "kitchen light" or even the hostname as used in my exmaple.
 
 **use:** generic-host, host-perf
 
