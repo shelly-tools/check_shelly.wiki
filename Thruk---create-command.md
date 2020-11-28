@@ -29,6 +29,6 @@ command_name: `check_shelly`
 
 command_line: `$USER2$/check_shelly -h=$HOSTADDRESS$`
 
-**Note: **In this example Shellys have no username & password set.
+**Note:** In this example Shellys have no username & password set.
 
 Then proceed with the next step adding your first host.
