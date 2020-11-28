@@ -23,3 +23,24 @@ Next step is the installation:
 After successful omd installation we have to install php-curl, which is needed for the check_shelly.
  
 `sudo apt-get install php-curl `
+
+
+# Configuration
+
+We start with creating a monitoring site. In this example the site is simply named "monitoring"
+
+`sudo omd create monitoring`
+
+now there should be some kind of feedback like this:
+
+`Created new site monitoring with version 3.30-labs-edition.`
+
+  `The site can be started with omd start monitoring.`
+  `The default web UI is available at https://omd/monitoring/`
+
+  `The admin user for the web applications is omdadmin with password: 4uz4R4P4`
+  `(It can be changed with the 'set_admin_password' command as site user.)`
+
+  `Please do a su - monitoring for administration of this site.`
+
+**Important:** there'S a new user "omdadmin" with random passwort created. Please 
