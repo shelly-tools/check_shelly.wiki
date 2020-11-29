@@ -4,7 +4,9 @@ Select **services** from the tabs and click **"Create Service"**
 
 ![select_service](https://user-images.githubusercontent.com/1027992/100538586-f24ec680-3230-11eb-9e70-430c8dafd9fd.png)
 
-Fill in the appropriate attributes
+### add service 
+
+Fill in the appropriate attributes:
 
 ![create_services](https://user-images.githubusercontent.com/1027992/100538713-c8e26a80-3231-11eb-897f-56953bb9be98.png)
 
@@ -16,6 +18,9 @@ Fill in the appropriate attributes
 
 **check_command:** check_shelly (our previously added command)
 
+
+### add check_interval attribute
+
 Then click "**add new attribute**". From the popup select the **"check_interval"** attribute.
 
 ![check_interval](https://user-images.githubusercontent.com/1027992/100538852-7d7c8c00-3232-11eb-87cf-21ace23ecb9b.png)
@@ -23,7 +28,10 @@ Then click "**add new attribute**". From the popup select the **"check_interval"
 Then click finish. You should see the the newly added attribute on the service configuration, add the value 1 (check is executed every minute).
 
 ![added_interval](https://user-images.githubusercontent.com/1027992/100538907-ec59e500-3232-11eb-9d88-42465afb576b.png)
+
 Once you added the value click **apply**
+
+### apply all changes
 
 We now created a check_command, a host and a service. Let's apply all changes and test it..
 
